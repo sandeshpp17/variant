@@ -1,0 +1,27 @@
+site_name: Payments API Documentation
+site_description: Payment processing API documentation
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+
+plugins:
+  - search
+  - variant:
+      product:
+        id: payments
+        name: Payments API
+        description: Payment processing documentation
+        owner: platform-team
+        category: api
+      version:
+        id: "2.0"
+        title: "Version 2.0"
+        aliases: ["latest", "stable"]
+        release_date: "2024-01-15"
+        status: released
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md

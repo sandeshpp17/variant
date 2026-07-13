@@ -1,0 +1,5 @@
+[console_scripts]
+variant = variant.cli:app
+
+[mkdocs.plugins]
+variant = variant.plugin:VariantPlugin

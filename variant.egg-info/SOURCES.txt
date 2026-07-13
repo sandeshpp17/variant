@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+tests/test_cli.py
+tests/test_plugin.py
+variant.egg-info/PKG-INFO
+variant.egg-info/SOURCES.txt
+variant.egg-info/dependency_links.txt
+variant.egg-info/entry_points.txt
+variant.egg-info/requires.txt
+variant.egg-info/top_level.txt
+variant/cli/__init__.py
+variant/cli/cli.py
+variant/models/__init__.py
+variant/models/product.py
+variant/models/version.py
+variant/plugin/__init__.py
+variant/plugin/plugin.py
